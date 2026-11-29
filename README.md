@@ -1,5 +1,8 @@
 # 天工（tiangong）— gpt-engineer 收编版
 
+![upstream](https://github.com/AntonOsika/gpt-engineer) · license `MIT` · community preservation fork
+
+
 > 原项目：[AntonOsika/gpt-engineer](https://github.com/AntonOsika/gpt-engineer)（54,936★）· CLI platform to experiment with codegen. Precursor to: https://lovable.dev。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。

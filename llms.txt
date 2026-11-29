@@ -1,0 +1,36 @@
+# 天工（tiangong）— gpt-engineer 收编版
+
+> 天工 — 收编存档与社区延续版 of AntonOsika/gpt-engineer (CLI platform to experiment with codegen. Precursor to: https://lovable.dev)
+
+## About
+
+- Upstream project: https://github.com/AntonOsika/gpt-engineer
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- docker/
+- docs/
+- gpt_engineer/
+- projects/
+- scripts/
+- tests/
+
+## Key files
+- .dockerignore
+- .env.template
+- .gitignore
+- .pre-commit-config.yaml
+- .readthedocs.yaml
+- ACKNOWLEDGMENTS.md
+- Acknowledgements.md
+- DISCLAIMER.md
+- GOVERNANCE.md
+- LICENSE
